@@ -1900,7 +1900,7 @@
 			)
 		)
 	)
-	(global_label "I2C_SCL"
+	(global_label "I2C_SDA"
 		(shape input)
 		(at 143.51 119.38 180)
 		(fields_autoplaced yes)
@@ -1912,7 +1912,7 @@
 		)
 		(uuid "74d8acf1-5e6f-4cde-a49f-1c3b85f327ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.9653 119.38 0)
+			(at 132.9048 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2212,7 +2212,7 @@
 			)
 		)
 	)
-	(global_label "I2C_SDA"
+	(global_label "I2C_SCL"
 		(shape input)
 		(at 143.51 116.84 180)
 		(fields_autoplaced yes)
@@ -2224,7 +2224,7 @@
 		)
 		(uuid "e851ace1-394c-434d-aff8-50f3a5e30680")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.9048 116.84 0)
+			(at 132.9653 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
