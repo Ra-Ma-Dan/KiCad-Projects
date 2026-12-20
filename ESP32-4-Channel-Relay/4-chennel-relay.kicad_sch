@@ -1,0 +1,203 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "37ca56f1-c893-4352-8ef2-02bccce7b812")
+	(paper "A4")
+	(title_block
+		(title "Almuhminun Holdings Ltd")
+		(date "2026-12-19")
+		(rev "1st Revision")
+	)
+	(lib_symbols)
+	(sheet
+		(at 195.58 17.78)
+		(size 76.2 73.66)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2e1768e9-daa5-4419-9210-eed0d9a7d479")
+		(property "Sheetname" "ports"
+			(at 195.58 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ports.kicad_sch"
+			(at 195.58 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4-chennel-relay"
+				(path "/37ca56f1-c893-4352-8ef2-02bccce7b812"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 104.14)
+		(size 78.74 87.63)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5aa4920a-25ed-4078-bcdc-3f734eec8060")
+		(property "Sheetname" "Relay_driver"
+			(at 20.32 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Relay_driver.kicad_sch"
+			(at 20.32 192.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4-chennel-relay"
+				(path "/37ca56f1-c893-4352-8ef2-02bccce7b812"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 19.05)
+		(size 73.66 74.93)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9ac1b62c-0a1a-4e1b-a04e-d3e4facfe823")
+		(property "Sheetname" "Untitled Sheet"
+			(at 106.68 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_Indicators.kicad_sch"
+			(at 106.68 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4-chennel-relay"
+				(path "/37ca56f1-c893-4352-8ef2-02bccce7b812"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 19.05)
+		(size 73.66 74.93)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f33ec294-52aa-42ec-87b9-2270f5d61628")
+		(property "Sheetname" "pwr_supply"
+			(at 17.78 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pwr_supply.kicad_sch"
+			(at 17.78 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "4-chennel-relay"
+				(path "/37ca56f1-c893-4352-8ef2-02bccce7b812"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

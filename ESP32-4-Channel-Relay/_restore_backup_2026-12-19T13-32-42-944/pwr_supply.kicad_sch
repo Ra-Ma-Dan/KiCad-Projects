@@ -1,0 +1,13 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0d54dfc3-bc41-47d6-b3be-53ce47fc8def")
+	(paper "A4")
+	(title_block
+		(title "Almuhminun Holdings Ltd")
+		(date "2026-12-19")
+		(rev "1st Revision")
+	)
+	(lib_symbols)
+)
