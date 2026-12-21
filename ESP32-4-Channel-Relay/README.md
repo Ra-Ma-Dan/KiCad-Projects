@@ -74,7 +74,7 @@ Pin	Label	Description
 
 
 ### PCB Layout (Top)
-![PCB Layout](./images/front.png")
+![PCB Layout](./images/front.png)
 
 ### PCB Layout (Bottom)
 ![PCB Layout](./images/back.png)
