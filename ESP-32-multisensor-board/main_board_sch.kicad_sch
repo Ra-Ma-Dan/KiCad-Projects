@@ -1,0 +1,157 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4cac334f-1e75-4386-8ef4-735e41f4561a")
+	(paper "A4")
+	(title_block
+		(date "2026-12-22")
+		(rev "1st Revision")
+		(company "Almuhminun Holdings")
+	)
+	(lib_symbols)
+	(sheet
+		(at 106.68 16.51)
+		(size 78.74 146.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b32d4625-d45c-42fe-8581-d41d8fcb8004")
+		(property "Sheetname" "mcu_sheet"
+			(at 106.68 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu_sheet.kicad_sch"
+			(at 106.68 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main_board_sch"
+				(path "/4cac334f-1e75-4386-8ef4-735e41f4561a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 16.51)
+		(size 86.36 146.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f3493194-8266-4e9d-8c40-155e4be07ac2")
+		(property "Sheetname" "pwr_sheet"
+			(at 15.24 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pwr_sheet.kicad_sch"
+			(at 15.24 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main_board_sch"
+				(path "/4cac334f-1e75-4386-8ef4-735e41f4561a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 195.58 16.51)
+		(size 87.63 146.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fa6acdeb-f9c3-4a44-bafe-dd1aa80a2992")
+		(property "Sheetname" "sensors_sheet"
+			(at 195.58 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors_sheet.kicad_sch"
+			(at 195.58 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main_board_sch"
+				(path "/4cac334f-1e75-4386-8ef4-735e41f4561a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
