@@ -11,8 +11,8 @@
 	)
 	(lib_symbols)
 	(sheet
-		(at 106.68 16.51)
-		(size 78.74 146.05)
+		(at 109.22 16.51)
+		(size 82.55 146.05)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -27,7 +27,7 @@
 		)
 		(uuid "b32d4625-d45c-42fe-8581-d41d8fcb8004")
 		(property "Sheetname" "mcu_sheet"
-			(at 106.68 15.7984 0)
+			(at 109.22 15.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38,7 +38,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu_sheet.kicad_sch"
-			(at 106.68 163.1446 0)
+			(at 109.22 163.1446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -58,7 +58,7 @@
 	)
 	(sheet
 		(at 15.24 16.51)
-		(size 86.36 146.05)
+		(size 90.17 146.05)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
