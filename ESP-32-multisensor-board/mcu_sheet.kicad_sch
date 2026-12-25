@@ -2205,12 +2205,20 @@
 		(uuid "18a03379-5b60-452e-a8d0-510b425381a1")
 	)
 	(no_connect
+		(at 116.84 125.73)
+		(uuid "19484b8e-1e37-4d13-bf30-3fd4772347f4")
+	)
+	(no_connect
 		(at 172.72 123.19)
 		(uuid "2161f2ca-0128-46ac-a85d-6b657b7441a0")
 	)
 	(no_connect
 		(at 172.72 113.03)
 		(uuid "282ae42d-a39a-4a35-9b6d-8f457879f0a9")
+	)
+	(no_connect
+		(at 142.24 123.19)
+		(uuid "31d4c79d-0e1c-474e-b2a5-707901508a80")
 	)
 	(no_connect
 		(at 172.72 120.65)
@@ -2245,8 +2253,16 @@
 		(uuid "8f12ca16-e88d-49a0-b747-5929d199ad79")
 	)
 	(no_connect
-		(at 142.24 92.71)
-		(uuid "b2a705a9-6830-4067-a3e4-4b663719de35")
+		(at 116.84 123.19)
+		(uuid "91362ea8-e581-46ea-9c5a-96ce6d72da58")
+	)
+	(no_connect
+		(at 172.72 102.87)
+		(uuid "b15fd1c8-db6b-43d6-9532-2aa63e21810c")
+	)
+	(no_connect
+		(at 142.24 125.73)
+		(uuid "bd4e46be-0a35-4995-9a5f-d7fb49117d9c")
 	)
 	(no_connect
 		(at 172.72 92.71)
@@ -2308,26 +2324,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 102.87) (xy 185.42 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b63a1ff-f1bf-4568-a63a-66fcb4ad9c39")
-	)
-	(wire
-		(pts
-			(xy 116.84 125.73) (xy 142.24 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "208314a0-6f4d-4f11-9e59-7decc25eead0")
-	)
-	(wire
-		(pts
 			(xy 172.72 87.63) (xy 187.96 87.63)
 		)
 		(stroke
@@ -2335,6 +2331,16 @@
 			(type default)
 		)
 		(uuid "22dde212-df64-4b7f-af93-7b25788dc828")
+	)
+	(wire
+		(pts
+			(xy 134.62 92.71) (xy 142.24 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25ddf6cc-34a1-4e4e-8b0b-5e2607c50182")
 	)
 	(wire
 		(pts
@@ -2698,16 +2704,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 123.19) (xy 142.24 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd38ccf0-d4f7-43ea-bc47-daafc66b40f0")
-	)
-	(wire
-		(pts
 			(xy 130.81 100.33) (xy 142.24 100.33)
 		)
 		(stroke
@@ -2850,7 +2846,7 @@
 			)
 		)
 	)
-	(global_label "USBDP_ESD"
+	(global_label "USB_ESD_P"
 		(shape input)
 		(at 187.96 90.17 0)
 		(fields_autoplaced yes)
@@ -2862,7 +2858,7 @@
 		)
 		(uuid "053381b4-3714-4682-89f7-701f69e9c16c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.8913 90.17 0)
+			(at 201.5889 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2874,7 +2870,7 @@
 			)
 		)
 	)
-	(global_label "TOF_INT_PIN"
+	(global_label "TOF_SHUT_PIN"
 		(shape input)
 		(at 116.84 118.11 180)
 		(fields_autoplaced yes)
@@ -2886,7 +2882,7 @@
 		)
 		(uuid "06f31363-6595-4b9d-adfd-9462ecc34ebf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.4247 118.11 0)
+			(at 100.4895 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2970,7 +2966,7 @@
 			)
 		)
 	)
-	(global_label "TOF_SHUT_PIN"
+	(global_label "TOF_INT_PIN"
 		(shape input)
 		(at 116.84 120.65 180)
 		(fields_autoplaced yes)
@@ -2982,7 +2978,7 @@
 		)
 		(uuid "3df585a7-d3d4-44e0-b807-bdbbf97240ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.4895 120.65 0)
+			(at 102.4247 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3042,19 +3038,19 @@
 			)
 		)
 	)
-	(global_label "IMU_INT_PIN"
+	(global_label "MCU_MISO"
 		(shape input)
-		(at 185.42 102.87 0)
+		(at 130.81 95.25 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "509e7433-13e2-4cc6-873c-e6536985dbdc")
+		(uuid "54ad5a23-0cae-44e3-a95d-c9a25312778f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.8353 102.87 0)
+			(at 118.2091 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3062,7 +3058,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -3079,6 +3075,30 @@
 		(uuid "56ec2d6d-52eb-4355-a013-b54a8d1191e9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 106.0534 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MCU_CLK"
+		(shape input)
+		(at 130.81 100.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5cd97b01-425d-49aa-ab16-0b8ef486012f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.2372 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3138,30 +3158,6 @@
 			)
 		)
 	)
-	(global_label "MCU_CLK"
-		(shape input)
-		(at 130.81 95.25 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "73a342ad-e01f-47b7-8286-562089720245")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 119.2372 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "BME_SPI_CS"
 		(shape input)
 		(at 185.42 105.41 0)
@@ -3186,7 +3182,7 @@
 			)
 		)
 	)
-	(global_label "USBDN_ESD"
+	(global_label "USB_ESD_N"
 		(shape input)
 		(at 187.96 87.63 0)
 		(fields_autoplaced yes)
@@ -3198,7 +3194,7 @@
 		)
 		(uuid "7cec48f0-247d-41d2-ab76-31cb4c7e84c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.9518 87.63 0)
+			(at 201.6494 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3306,30 +3302,6 @@
 			)
 		)
 	)
-	(global_label "MCU_MISO"
-		(shape input)
-		(at 130.81 100.33 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c740217e-b369-4749-885b-e190794104fb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.2091 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "UART_TX"
 		(shape input)
 		(at 187.96 80.01 0)
@@ -3351,6 +3323,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_INT_PIN"
+		(shape input)
+		(at 134.62 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f59542bd-1630-41a1-a139-25e2ee52019e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.2047 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)

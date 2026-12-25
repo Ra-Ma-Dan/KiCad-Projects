@@ -5546,30 +5546,6 @@
 			)
 		)
 	)
-	(global_label "+5V"
-		(shape input)
-		(at 140.97 140.97 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "58d51b79-080c-4712-9dce-73e184ed2854")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 134.1143 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "PWM1"
 		(shape input)
 		(at 139.7 165.1 0)
@@ -5594,7 +5570,7 @@
 			)
 		)
 	)
-	(global_label "USBDP_ESD"
+	(global_label "USB_ESD_P"
 		(shape input)
 		(at 151.13 62.23 0)
 		(fields_autoplaced yes)
@@ -5606,7 +5582,7 @@
 		)
 		(uuid "a0d9936b-e2ef-482f-a968-402e54202fe3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.0613 62.23 0)
+			(at 164.7589 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5618,7 +5594,7 @@
 			)
 		)
 	)
-	(global_label "UART_RX"
+	(global_label "UART_TX"
 		(shape input)
 		(at 57.15 154.94 0)
 		(fields_autoplaced yes)
@@ -5630,7 +5606,7 @@
 		)
 		(uuid "a43d009e-7bd6-4324-a05c-3a34ef7dacfc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 68.239 154.94 0)
+			(at 67.9366 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5690,7 +5666,7 @@
 			)
 		)
 	)
-	(global_label "UART_TX"
+	(global_label "UART_RX"
 		(shape input)
 		(at 57.15 157.48 0)
 		(fields_autoplaced yes)
@@ -5702,7 +5678,7 @@
 		)
 		(uuid "d455d661-f324-485e-a0dd-b2f6c13ad338")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 67.9366 157.48 0)
+			(at 68.239 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5738,6 +5714,30 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape input)
+		(at 140.97 140.97 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dc67e2ef-093b-4195-9e53-c3aca5936e5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 140.97 134.1143 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "+3.3V"
 		(shape input)
 		(at 57.15 142.24 90)
@@ -5759,6 +5759,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 140.97 176.53 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e69fb65a-b14e-45ca-9740-8e2d001a8dbc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 140.97 183.3857 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -5786,31 +5810,7 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape input)
-		(at 140.97 176.53 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e8b12005-a60f-43ae-a28f-b17a06bedb6c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 183.3857 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "USBDN_ESD"
+	(global_label "USB_ESD_N"
 		(shape input)
 		(at 151.13 59.69 0)
 		(fields_autoplaced yes)
@@ -5822,7 +5822,7 @@
 		)
 		(uuid "fdbe4cf7-af43-46bf-9a91-58b4f43fb8dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1218 59.69 0)
+			(at 164.8194 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -90,13 +90,17 @@ USB Differential Impedance
 	90 Ω differential (USB_D+ / USB_D-)
 
 
+### Schematic Capture
+![Schematic Preview](./images/schmatic.png)
+
 Layout Views
+### PCB Layout (Top)
+![PCB Layout](./images/pcb_layer.png)
 
+### 3D Render before routing
+![PCB Layout](./images/front_layer.png)
 
-Top Copper & Silkscreen (F.Cu)	Bottom Copper & Silkscreen (B.Cu)
-
-
-3D Render (Front)	3D Render (Back)
-
+### 3D Render after routing
+![PCB Layout](./images/routed.png)
 
 Routing & Placement Notes
