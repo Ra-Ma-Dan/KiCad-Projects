@@ -593,7 +593,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "fabs_files/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
