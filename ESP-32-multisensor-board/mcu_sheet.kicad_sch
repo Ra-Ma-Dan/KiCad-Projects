@@ -2806,6 +2806,26 @@
 		)
 		(uuid "f058499a-8e1e-4c37-b1d5-239ab61aaa93")
 	)
+	(label "MCU_EN_pin"
+		(at 120.65 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3048acff-1eaa-49c0-bf6a-3770a2d41d33")
+	)
+	(label "MCU_boot_pin"
+		(at 123.19 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6eb2ad3b-1f7e-4f2a-be6e-8a600cdf623d")
+	)
 	(global_label "UART_RX"
 		(shape input)
 		(at 187.96 82.55 0)
